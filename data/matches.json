@@ -1,44 +1,6 @@
 {
-  "updatedAt": "2026-11-28T07:56:01.144Z",
+  "updatedAt": "2026-11-28T20:11:53.305Z",
   "matches": [
-    {
-      "id": "serie_a-2026-11-28-frosinone-parma",
-      "competition": "serie_a",
-      "group": "serie_a",
-      "home": "Frosinone",
-      "away": "Parma",
-      "kickoff": "2026-11-28T15:00:00+01:00",
-      "broadcasters": [
-        {
-          "kind": "dazn",
-          "name": "DAZN",
-          "confirmed": true
-        }
-      ],
-      "sources": [
-        "https://www.espn.com/soccer/match/_/gameId/401875081",
-        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
-      ]
-    },
-    {
-      "id": "serie_a-2026-11-28-torino-lazio",
-      "competition": "serie_a",
-      "group": "serie_a",
-      "home": "Torino",
-      "away": "Lazio",
-      "kickoff": "2026-11-28T18:00:00+01:00",
-      "broadcasters": [
-        {
-          "kind": "dazn",
-          "name": "DAZN",
-          "confirmed": true
-        }
-      ],
-      "sources": [
-        "https://www.espn.com/soccer/match/_/gameId/401874826",
-        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
-      ]
-    },
     {
       "id": "serie_a-2026-11-28-inter-genoa",
       "competition": "serie_a",
