@@ -1,31 +1,6 @@
 {
-  "updatedAt": "2026-11-28T20:11:53.305Z",
+  "updatedAt": "2026-11-29T07:35:26.777Z",
   "matches": [
-    {
-      "id": "serie_a-2026-11-28-inter-genoa",
-      "competition": "serie_a",
-      "group": "serie_a",
-      "home": "Inter",
-      "away": "Genoa",
-      "kickoff": "2026-11-28T20:45:00+01:00",
-      "broadcasters": [
-        {
-          "kind": "sky",
-          "name": "Sky Sport / NOW",
-          "confirmed": true
-        },
-        {
-          "kind": "dazn",
-          "name": "DAZN",
-          "confirmed": true
-        }
-      ],
-      "sources": [
-        "https://www.espn.com/soccer/match/_/gameId/401874977",
-        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w",
-        "https://programmi.sky.it/sport/calcio/serie-a"
-      ]
-    },
     {
       "id": "serie_a-2026-11-29-udinese-fiorentina",
       "competition": "serie_a",
@@ -867,6 +842,107 @@
         "https://www.espn.com/soccer/match/_/gameId/401874813",
         "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w",
         "https://programmi.sky.it/sport/calcio/serie-a"
+      ]
+    },
+    {
+      "id": "serie_a-2026-12-20-fiorentina-bologna",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "kickoff": "2026-12-20T12:30:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401874836",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2026-12-20-torino-cagliari",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Torino",
+      "away": "Cagliari",
+      "kickoff": "2026-12-20T15:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401874785",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2026-12-20-venezia-monza",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Venezia",
+      "away": "Monza",
+      "kickoff": "2026-12-20T15:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875118",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2026-12-20-genoa-udinese",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Genoa",
+      "away": "Udinese",
+      "kickoff": "2026-12-20T18:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        },
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875045",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w",
+        "https://programmi.sky.it/sport/calcio/serie-a"
+      ]
+    },
+    {
+      "id": "serie_a-2026-12-20-atalanta-napoli",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Atalanta",
+      "away": "Napoli",
+      "kickoff": "2026-12-20T20:45:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401874777",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
       ]
     }
   ]
