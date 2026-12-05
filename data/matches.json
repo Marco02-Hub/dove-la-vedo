@@ -1,44 +1,6 @@
 {
-  "updatedAt": "2026-12-05T07:55:43.561Z",
+  "updatedAt": "2026-12-05T20:35:50.309Z",
   "matches": [
-    {
-      "id": "serie_a-2026-12-05-monza-como",
-      "competition": "serie_a",
-      "group": "serie_a",
-      "home": "Monza",
-      "away": "Como",
-      "kickoff": "2026-12-05T15:00:00+01:00",
-      "broadcasters": [
-        {
-          "kind": "dazn",
-          "name": "DAZN",
-          "confirmed": true
-        }
-      ],
-      "sources": [
-        "https://www.espn.com/soccer/match/_/gameId/401874975",
-        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
-      ]
-    },
-    {
-      "id": "serie_a-2026-12-05-frosinone-inter",
-      "competition": "serie_a",
-      "group": "serie_a",
-      "home": "Frosinone",
-      "away": "Inter",
-      "kickoff": "2026-12-05T18:00:00+01:00",
-      "broadcasters": [
-        {
-          "kind": "dazn",
-          "name": "DAZN",
-          "confirmed": true
-        }
-      ],
-      "sources": [
-        "https://www.espn.com/soccer/match/_/gameId/401875023",
-        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
-      ]
-    },
     {
       "id": "serie_a-2026-12-05-napoli-lecce",
       "competition": "serie_a",
