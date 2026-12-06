@@ -1,31 +1,6 @@
 {
-  "updatedAt": "2026-12-05T20:35:50.309Z",
+  "updatedAt": "2026-12-06T07:41:36.369Z",
   "matches": [
-    {
-      "id": "serie_a-2026-12-05-napoli-lecce",
-      "competition": "serie_a",
-      "group": "serie_a",
-      "home": "Napoli",
-      "away": "Lecce",
-      "kickoff": "2026-12-05T20:45:00+01:00",
-      "broadcasters": [
-        {
-          "kind": "sky",
-          "name": "Sky Sport / NOW",
-          "confirmed": true
-        },
-        {
-          "kind": "dazn",
-          "name": "DAZN",
-          "confirmed": true
-        }
-      ],
-      "sources": [
-        "https://www.espn.com/soccer/match/_/gameId/401874788",
-        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w",
-        "https://programmi.sky.it/sport/calcio/serie-a"
-      ]
-    },
     {
       "id": "serie_a-2026-12-06-genoa-torino",
       "competition": "serie_a",
