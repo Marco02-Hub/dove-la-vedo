@@ -1,25 +1,6 @@
 {
-  "updatedAt": "2026-12-06T20:37:03.192Z",
+  "updatedAt": "2026-12-07T08:23:33.770Z",
   "matches": [
-    {
-      "id": "serie_a-2026-12-06-milan-parma",
-      "competition": "serie_a",
-      "group": "serie_a",
-      "home": "Milan",
-      "away": "Parma",
-      "kickoff": "2026-12-06T20:45:00+01:00",
-      "broadcasters": [
-        {
-          "kind": "dazn",
-          "name": "DAZN",
-          "confirmed": true
-        }
-      ],
-      "sources": [
-        "https://www.espn.com/soccer/match/_/gameId/401874995",
-        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
-      ]
-    },
     {
       "id": "serie_a-2026-12-07-venezia-sassuolo",
       "competition": "serie_a",
