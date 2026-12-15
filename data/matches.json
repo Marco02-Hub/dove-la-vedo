@@ -1,50 +1,6 @@
 {
-  "updatedAt": "2026-12-14T14:19:07.136Z",
+  "updatedAt": "2026-12-15T14:00:18.516Z",
   "matches": [
-    {
-      "id": "serie_a-2026-12-14-atalanta-genoa",
-      "competition": "serie_a",
-      "group": "serie_a",
-      "home": "Atalanta",
-      "away": "Genoa",
-      "kickoff": "2026-12-14T18:30:00+01:00",
-      "broadcasters": [
-        {
-          "kind": "dazn",
-          "name": "DAZN",
-          "confirmed": true
-        }
-      ],
-      "sources": [
-        "https://www.espn.com/soccer/match/_/gameId/401875032",
-        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
-      ]
-    },
-    {
-      "id": "serie_a-2026-12-14-juventus-monza",
-      "competition": "serie_a",
-      "group": "serie_a",
-      "home": "Juventus",
-      "away": "Monza",
-      "kickoff": "2026-12-14T20:45:00+01:00",
-      "broadcasters": [
-        {
-          "kind": "sky",
-          "name": "Sky Sport / NOW",
-          "confirmed": true
-        },
-        {
-          "kind": "dazn",
-          "name": "DAZN",
-          "confirmed": true
-        }
-      ],
-      "sources": [
-        "https://www.espn.com/soccer/match/_/gameId/401874783",
-        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w",
-        "https://programmi.sky.it/sport/calcio/serie-a"
-      ]
-    },
     {
       "id": "serie_a-2026-12-18-frosinone-lazio",
       "competition": "serie_a",
@@ -459,6 +415,75 @@
       "sources": [
         "https://www.espn.com/soccer/match/_/gameId/401875000",
         "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-05-genoa-monza",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Genoa",
+      "away": "Monza",
+      "kickoff": "2027-01-05T18:30:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875126",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-05-venezia-roma",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Venezia",
+      "away": "Roma",
+      "kickoff": "2027-01-05T18:30:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        },
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875099",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w",
+        "https://programmi.sky.it/sport/calcio/serie-a"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-05-milan-fiorentina",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Milan",
+      "away": "Fiorentina",
+      "kickoff": "2027-01-05T20:45:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        },
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875034",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w",
+        "https://programmi.sky.it/sport/calcio/serie-a"
       ]
     }
   ]
