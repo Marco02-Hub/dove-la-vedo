@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:00:18.516Z",
+  "updatedAt": "2026-12-16T08:39:14.845Z",
   "matches": [
     {
       "id": "serie_a-2026-12-18-frosinone-lazio",
@@ -484,6 +484,107 @@
         "https://www.espn.com/soccer/match/_/gameId/401875034",
         "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w",
         "https://programmi.sky.it/sport/calcio/serie-a"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-06-juventus-torino",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Juventus",
+      "away": "Torino",
+      "kickoff": "2027-01-06T12:30:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875070",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-06-frosinone-bologna",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Frosinone",
+      "away": "Bologna",
+      "kickoff": "2027-01-06T15:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        },
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875087",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w",
+        "https://programmi.sky.it/sport/calcio/serie-a"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-06-lecce-parma",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Lecce",
+      "away": "Parma",
+      "kickoff": "2027-01-06T15:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875033",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-06-atalanta-como",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Atalanta",
+      "away": "Como",
+      "kickoff": "2027-01-06T18:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401874843",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-06-lazio-inter",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Lazio",
+      "away": "Inter",
+      "kickoff": "2027-01-06T20:45:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401874778",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
       ]
     }
   ]
