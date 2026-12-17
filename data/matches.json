@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:08:55.455Z",
+  "updatedAt": "2026-12-17T05:59:14.520Z",
   "matches": [
     {
       "id": "serie_a-2026-12-18-frosinone-lazio",
@@ -584,6 +584,44 @@
       ],
       "sources": [
         "https://www.espn.com/soccer/match/_/gameId/401874778",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-07-sassuolo-udinese",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Sassuolo",
+      "away": "Udinese",
+      "kickoff": "2027-01-07T18:30:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401874999",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-07-napoli-cagliari",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Napoli",
+      "away": "Cagliari",
+      "kickoff": "2027-01-07T20:45:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401874787",
         "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
       ]
     }
