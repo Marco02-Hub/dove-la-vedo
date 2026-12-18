@@ -1,50 +1,6 @@
 {
-  "updatedAt": "2026-12-18T12:54:15.663Z",
+  "updatedAt": "2026-12-18T22:04:47.702Z",
   "matches": [
-    {
-      "id": "serie_a-2026-12-18-frosinone-lazio",
-      "competition": "serie_a",
-      "group": "serie_a",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "kickoff": "2026-12-18T18:30:00+01:00",
-      "broadcasters": [
-        {
-          "kind": "sky",
-          "name": "Sky Sport / NOW",
-          "confirmed": true
-        },
-        {
-          "kind": "dazn",
-          "name": "DAZN",
-          "confirmed": true
-        }
-      ],
-      "sources": [
-        "https://www.espn.com/soccer/match/_/gameId/401875016",
-        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w",
-        "https://programmi.sky.it/sport/calcio/serie-a"
-      ]
-    },
-    {
-      "id": "serie_a-2026-12-18-lecce-inter",
-      "competition": "serie_a",
-      "group": "serie_a",
-      "home": "Lecce",
-      "away": "Inter",
-      "kickoff": "2026-12-18T20:45:00+01:00",
-      "broadcasters": [
-        {
-          "kind": "dazn",
-          "name": "DAZN",
-          "confirmed": true
-        }
-      ],
-      "sources": [
-        "https://www.espn.com/soccer/match/_/gameId/401874996",
-        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
-      ]
-    },
     {
       "id": "serie_a-2026-12-19-sassuolo-parma",
       "competition": "serie_a",
