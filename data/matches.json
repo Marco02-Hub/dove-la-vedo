@@ -1,44 +1,6 @@
 {
-  "updatedAt": "2026-12-19T12:20:43.517Z",
+  "updatedAt": "2026-12-19T21:25:44.813Z",
   "matches": [
-    {
-      "id": "serie_a-2026-12-19-sassuolo-parma",
-      "competition": "serie_a",
-      "group": "serie_a",
-      "home": "Sassuolo",
-      "away": "Parma",
-      "kickoff": "2026-12-19T15:00:00+01:00",
-      "broadcasters": [
-        {
-          "kind": "dazn",
-          "name": "DAZN",
-          "confirmed": true
-        }
-      ],
-      "sources": [
-        "https://www.espn.com/soccer/match/_/gameId/401874973",
-        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
-      ]
-    },
-    {
-      "id": "serie_a-2026-12-19-milan-como",
-      "competition": "serie_a",
-      "group": "serie_a",
-      "home": "Milan",
-      "away": "Como",
-      "kickoff": "2026-12-19T18:00:00+01:00",
-      "broadcasters": [
-        {
-          "kind": "dazn",
-          "name": "DAZN",
-          "confirmed": true
-        }
-      ],
-      "sources": [
-        "https://www.espn.com/soccer/match/_/gameId/401875044",
-        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
-      ]
-    },
     {
       "id": "serie_a-2026-12-19-roma-juventus",
       "competition": "serie_a",
