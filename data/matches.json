@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:04:47.702Z",
+  "updatedAt": "2026-12-19T05:21:17.900Z",
   "matches": [
     {
       "id": "serie_a-2026-12-19-sassuolo-parma",
@@ -579,6 +579,69 @@
       "sources": [
         "https://www.espn.com/soccer/match/_/gameId/401874787",
         "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-09-monza-frosinone",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Monza",
+      "away": "Frosinone",
+      "kickoff": "2027-01-09T15:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401874794",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-09-roma-milan",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Roma",
+      "away": "Milan",
+      "kickoff": "2027-01-09T18:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875089",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-09-bologna-genoa",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Bologna",
+      "away": "Genoa",
+      "kickoff": "2027-01-09T20:45:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        },
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401874997",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w",
+        "https://programmi.sky.it/sport/calcio/serie-a"
       ]
     }
   ]
