@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:00:27.205Z",
+  "updatedAt": "2026-12-25T06:13:55.403Z",
   "matches": [
     {
       "id": "serie_a-2027-01-02-cagliari-genoa",
@@ -623,6 +623,44 @@
         "https://www.espn.com/soccer/match/_/gameId/401874835",
         "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w",
         "https://programmi.sky.it/sport/calcio/serie-a"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-15-parma-inter",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Parma",
+      "away": "Inter",
+      "kickoff": "2027-01-15T18:30:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875129",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-15-atalanta-roma",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Atalanta",
+      "away": "Roma",
+      "kickoff": "2027-01-15T20:45:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875030",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
       ]
     }
   ]
