@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:56:43.245Z",
+  "updatedAt": "2026-12-27T05:53:18.745Z",
   "matches": [
     {
       "id": "serie_a-2027-01-02-cagliari-genoa",
@@ -717,6 +717,82 @@
       ],
       "sources": [
         "https://www.espn.com/soccer/match/_/gameId/401875092",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-17-lecce-udinese",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Lecce",
+      "away": "Udinese",
+      "kickoff": "2027-01-17T12:30:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875048",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-17-sassuolo-monza",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Sassuolo",
+      "away": "Monza",
+      "kickoff": "2027-01-17T15:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401874818",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-17-milan-torino",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Milan",
+      "away": "Torino",
+      "kickoff": "2027-01-17T18:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875010",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-17-juventus-genoa",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Juventus",
+      "away": "Genoa",
+      "kickoff": "2027-01-17T20:45:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875059",
         "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
       ]
     }
