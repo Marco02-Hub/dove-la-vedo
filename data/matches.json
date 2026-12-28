@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:22:22.815Z",
+  "updatedAt": "2026-12-28T06:47:43.340Z",
   "matches": [
     {
       "id": "serie_a-2027-01-02-cagliari-genoa",
@@ -793,6 +793,25 @@
       ],
       "sources": [
         "https://www.espn.com/soccer/match/_/gameId/401875059",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-18-venezia-frosinone",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Venezia",
+      "away": "Frosinone",
+      "kickoff": "2027-01-18T20:45:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875132",
         "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
       ]
     }
