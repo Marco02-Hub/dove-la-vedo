@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:34:11.937Z",
+  "updatedAt": "2026-12-29T07:16:34.151Z",
   "matches": [
     {
       "id": "serie_a-2027-01-02-cagliari-genoa",
@@ -813,6 +813,114 @@
       "sources": [
         "https://www.espn.com/soccer/match/_/gameId/401875132",
         "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
+      ]
+    },
+    {
+      "id": "ucl-2027-01-19-bodo-glimt-atletico-madrid",
+      "competition": "ucl",
+      "group": "top",
+      "home": "Bodø/Glimt",
+      "away": "Atlético Madrid",
+      "kickoff": "2027-01-19T18:45:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401915364"
+      ]
+    },
+    {
+      "id": "ucl-2027-01-19-aek-atene-roma",
+      "competition": "ucl",
+      "group": "italiane",
+      "home": "AEK Atene",
+      "away": "Roma",
+      "kickoff": "2027-01-19T21:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401915362"
+      ]
+    },
+    {
+      "id": "ucl-2027-01-19-aston-villa-dortmund",
+      "competition": "ucl",
+      "group": "top",
+      "home": "Aston Villa",
+      "away": "Dortmund",
+      "kickoff": "2027-01-19T21:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401915279"
+      ]
+    },
+    {
+      "id": "ucl-2027-01-19-inter-liverpool",
+      "competition": "ucl",
+      "group": "italiane",
+      "home": "Inter",
+      "away": "Liverpool",
+      "kickoff": "2027-01-19T21:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401915360"
+      ]
+    },
+    {
+      "id": "ucl-2027-01-19-porto-slavia-praga",
+      "competition": "ucl",
+      "group": "top",
+      "home": "Porto",
+      "away": "Slavia Praga",
+      "kickoff": "2027-01-19T21:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401915278"
+      ]
+    },
+    {
+      "id": "ucl-2027-01-19-real-madrid-lask",
+      "competition": "ucl",
+      "group": "top",
+      "home": "Real Madrid",
+      "away": "LASK",
+      "kickoff": "2027-01-19T21:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401915280"
       ]
     }
   ]
