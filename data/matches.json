@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:02:17.177Z",
+  "updatedAt": "2026-12-30T06:39:06.939Z",
   "matches": [
     {
       "id": "serie_a-2027-01-02-cagliari-genoa",
@@ -921,6 +921,116 @@
       ],
       "sources": [
         "https://www.espn.com/soccer/match/_/gameId/401915280"
+      ]
+    },
+    {
+      "id": "ucl-2027-01-20-sabah-napoli",
+      "competition": "ucl",
+      "group": "italiane",
+      "home": "Sabah",
+      "away": "Napoli",
+      "kickoff": "2027-01-20T18:45:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "note": "il mercoledì Prime Video sceglie una partita delle italiane",
+          "confirmed": false
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401915358"
+      ]
+    },
+    {
+      "id": "ucl-2027-01-20-betis-arsenal",
+      "competition": "ucl",
+      "group": "top",
+      "home": "Betis",
+      "away": "Arsenal",
+      "kickoff": "2027-01-20T21:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401915275"
+      ]
+    },
+    {
+      "id": "ucl-2027-01-20-como-psg",
+      "competition": "ucl",
+      "group": "italiane",
+      "home": "Como",
+      "away": "PSG",
+      "kickoff": "2027-01-20T21:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "note": "il mercoledì Prime Video sceglie una partita delle italiane",
+          "confirmed": false
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401915273"
+      ]
+    },
+    {
+      "id": "ucl-2027-01-20-lens-manchester-city",
+      "competition": "ucl",
+      "group": "top",
+      "home": "Lens",
+      "away": "Manchester City",
+      "kickoff": "2027-01-20T21:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401915274"
+      ]
+    },
+    {
+      "id": "ucl-2027-01-20-manchester-united-bayern",
+      "competition": "ucl",
+      "group": "top",
+      "home": "Manchester United",
+      "away": "Bayern",
+      "kickoff": "2027-01-20T21:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401915357"
+      ]
+    },
+    {
+      "id": "ucl-2027-01-20-sporting-barcellona",
+      "competition": "ucl",
+      "group": "top",
+      "home": "Sporting",
+      "away": "Barcellona",
+      "kickoff": "2027-01-20T21:00:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "sky",
+          "name": "Sky Sport / NOW",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401915356"
       ]
     }
   ]
