@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:55:43.236Z",
+  "updatedAt": "2027-01-01T07:03:33.062Z",
   "matches": [
     {
       "id": "serie_a-2027-01-02-cagliari-genoa",
@@ -1031,6 +1031,25 @@
       ],
       "sources": [
         "https://www.espn.com/soccer/match/_/gameId/401915356"
+      ]
+    },
+    {
+      "id": "serie_a-2027-01-22-bologna-atalanta",
+      "competition": "serie_a",
+      "group": "serie_a",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "kickoff": "2027-01-22T20:45:00+01:00",
+      "broadcasters": [
+        {
+          "kind": "dazn",
+          "name": "DAZN",
+          "confirmed": true
+        }
+      ],
+      "sources": [
+        "https://www.espn.com/soccer/match/_/gameId/401875024",
+        "https://www.dazn.com/it-IT/news/calcio/calendario-completo-serie-a-dove-vedere-le-partite/1qtugc7g9k7w71sjt6einxmm8w"
       ]
     }
   ]
